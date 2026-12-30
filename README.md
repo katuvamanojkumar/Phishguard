@@ -201,19 +201,19 @@ Requires Node.js (v20+ recommended).
 
 ```bash
 # Install dependencies
-npm install
+bun install
 
 # Start local development server (http://localhost:3000)
-npm run dev
+bun run dev
 
 # Run TypeScript type check
-npm run lint
+bun run lint
 
 # Build production bundle
-npm run build
+bun run build
 
 # Preview production build locally
-npm run preview
+bun run preview
 
 # Run the offline analyzer unit test suite
 npx tsx --test src/engine/urlAnalyzer.test.ts src/engine/emailAnalyzer.test.ts
