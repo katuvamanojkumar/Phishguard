@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard — Phishing & Fraud URL/Email Detector",
+  "description": "A defensive, client-side security education tool that analyzes URLs and raw emails for phishing and fraud indicators with transparent heuristic risk scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
